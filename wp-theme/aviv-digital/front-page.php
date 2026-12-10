@@ -34,7 +34,7 @@ $wa_icon = avivdigital_whatsapp_icon();
         <div class="hero-dot d2"></div>
         <div class="hero-dot d3"></div>
         <svg class="hero-sprout-lg" viewBox="0 0 26 34">
-          <path class="stem" d="M13 33 V11"/>
+          <path d="M11.5 11 L14.5 11 L13.25 30 Q13 33.6 12.75 30 Z"/>
           <path d="M12 14 C6 13 3 7 4.5 3 C10 4.5 12.5 8 12.5 14 Z"/>
           <path d="M14 14 C20 13 23 7 21.5 3 C16 4.5 13.5 8 13.5 14 Z"/>
           <path d="M13 8.5 C10.5 6 10.5 3 13 1 C15.5 3 15.5 6 13 8.5 Z"/>

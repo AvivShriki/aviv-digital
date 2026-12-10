@@ -149,8 +149,7 @@ body {
   transform: translate(-50%, -50%); transform-origin: bottom center;
   animation: sway 6s ease-in-out infinite;
 }
-.hero-sprout-lg .stem { stroke: var(--black); stroke-width: 1.8; fill: none; stroke-linecap: round; }
-.hero-sprout-lg path:not(.stem) { fill: var(--black); }
+.hero-sprout-lg path { fill: var(--black); }
 .hero-dot { position: absolute; border-radius: 50%; }
 .hero-dot.d1 { width: 16px; height: 16px; top: 10%; left: 16%; background: var(--black); animation: float 5s ease-in-out infinite; }
 .hero-dot.d2 { width: 22px; height: 22px; bottom: 14%; right: 10%; border: 2px solid var(--black); animation: float 7s ease-in-out infinite 1s; }
