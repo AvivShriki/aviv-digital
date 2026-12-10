@@ -18,7 +18,7 @@
     <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="brand">
       <span class="logo-mark">
         <?php echo avivdigital_logo_svg( '#000' ); ?>
-        אביב דיגיטל
+        אביב קריאטיב
       </span>
     </a>
 

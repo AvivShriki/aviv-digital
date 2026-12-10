@@ -1,4 +1,4 @@
-// אביב דיגיטל — עמוד הבית: תפריט מובייל + חשיפה בגלילה
+// אביב קריאטיב — עמוד הבית: תפריט מובייל + חשיפה בגלילה
 
 document.addEventListener('DOMContentLoaded', () => {
   initNavToggle();
