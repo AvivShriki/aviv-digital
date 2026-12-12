@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://avivdigi.com/sitemap.xml
